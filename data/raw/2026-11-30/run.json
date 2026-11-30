@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "started_at": "2026-11-30T16:59:55.920128+00:00",
+  "queries": 308,
+  "errors": [
+    "metadata: 500 Server Error: Internal Server Error for url: https://api.appstoreconnect.apple.com/v1/appInfos/2c5260ed-774e-4581-ad8e-1d7e655af692/appInfoLocalizations?fields%5BappInfoLocalizations%5D=locale%2Cname%2Csubtitle&limit=200"
+  ],
+  "metadata": "error: 500 Server Error: Internal Server Error for url: https://api.appstoreconnect.apple.com/v1/appInfos/2c5260ed-774e-4581-ad8e-1d7e655af692/appInfoLocalizations?fields%5BappInfoLocalizations%5D=locale%2Cname%2Csubtitle&limit=200",
+  "finished_at": "2026-11-30T17:30:33.450356+00:00",
+  "duration_s": 1838,
+  "failed_queries": 0,
+  "ranking_rows": 14494,
+  "app_rows": 1918,
+  "status": "ok"
+}
