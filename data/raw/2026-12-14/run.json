@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-14",
+  "started_at": "2026-12-14T00:00:21.972038+00:00",
+  "queries": 324,
+  "errors": [
+    "metadata: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=30)"
+  ],
+  "metadata": "error: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=30)",
+  "finished_at": "2026-12-14T00:32:35.050500+00:00",
+  "duration_s": 1933,
+  "failed_queries": 0,
+  "ranking_rows": 15320,
+  "app_rows": 2010,
+  "status": "ok"
+}
