@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-27",
+  "started_at": "2026-12-27T11:51:22.940348+00:00",
+  "queries": 335,
+  "errors": [],
+  "metadata": "ok (19 apps)",
+  "finished_at": "2026-12-27T12:25:22.256868+00:00",
+  "duration_s": 2039,
+  "failed_queries": 0,
+  "ranking_rows": 15914,
+  "app_rows": 2117,
+  "status": "ok"
+}
